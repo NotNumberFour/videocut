@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -p /c/git/videocut/documentacao_pipeline_multiplataforma_postgres_csharp_react.docx word/document.xml)",
+      "Bash(sed 's/<[^>]*>//g')",
+      "WebSearch",
+      "WebFetch(domain:developers.tiktok.com)",
+      "Bash(dotnet new:*)",
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet add:*)",
+      "Bash(dotnet --version)",
+      "Bash(dotnet build:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(dotnet tool:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(dotnet ef:*)",
+      "Bash(ls c:/git/videocut/*.sln)",
+      "Bash(dotnet restore:*)",
+      "Bash(find /c/git/videocut -not -path */node_modules/* -not -path */.vs/* -not -path */.git/* -type d)"
+    ]
+  }
+}

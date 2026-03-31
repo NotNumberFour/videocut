@@ -1,0 +1,49 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+launchSettings.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Node / React
+node_modules/
+dist/
+.cache/
+
+# Ambiente
+.env
+*.env.local
+
+# Sessões Playwright (NUNCA commitar)
+data/sessions/
+playwright-report/
+test-results/
+
+# Vídeos e mídia
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.wav
+*.mp3
+*.webm
+
+# EF Core migrations geradas automaticamente não precisam ser ignoradas
+# mas o banco de dados sim
+*.db
+*.sqlite
+
+# Outros
+.DS_Store
+Thumbs.db
+*.log
